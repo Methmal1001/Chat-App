@@ -1,0 +1,19 @@
+# Dependencies & build output (any sub-project)
+node_modules/
+.nuxt/
+.output/
+.data/
+dist/
+
+# Environment & logs
+.env
+.env.*
+!.env.example
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
